@@ -1,0 +1,288 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dulces - DE MARKET CUENCA</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f2;
+    margin: 0;
+}
+
+header {
+    background-color: #16833b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #125c2e;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.titulo {
+    text-align: center;
+    color: #16833b;
+    margin-top: 30px;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.producto {
+    background-color: white;
+    width: 220px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.producto img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    color: #16833b;
+}
+
+.precio {
+    color: #125c2e;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #16833b;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #125c2e;
+}
+
+footer {
+    background-color: #125c2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .producto {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>DE MARKET CUENCA</h1>
+    <h2>SECCIÓN DE DULCES Y GOLOSINAS</h2>
+    <p>¡Disfruta de nuestros deliciosos dulces!</p>
+
+<nav>
+    <a href="index.html">INICIO</a>
+    <a href="cocina.html">COCINA</a>
+    <a href="dulces.html">DULCES</a>
+    <a href="lacteos.html">LÁCTEOS</a>
+    <a href="limpieza.html">LIMPIEZA</a>
+</nav>
+
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<h2 class="titulo" id="productos">NUESTROS DULCES</h2>
+
+<p style="text-align:center;">
+Encuentra tus golosinas favoritas a excelentes precios.
+</p>
+
+<div class="contenedor">
+
+    <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeNifmWfVkefdy-V2THG0rc8TrztfNIGcGDXJ-VFC3XA2tGMY19gsAERk&s=10">
+        <h3>Chocolate</h3>
+        <p>Chocolate dulce y delicioso.</p>
+        <p class="precio">$1.25</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://m.media-amazon.com/images/I/A153JTsiAdL._AC_UF894,1000_QL80_.jpg">
+        <h3>Gomitas</h3>
+        <p>Gomitas de diferentes sabores.</p>
+        <p class="precio">$0.75</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400">
+        <h3>Galletas</h3>
+        <p>Galletas crujientes.</p>
+        <p class="precio">$1.00</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://storage.googleapis.com/cf-max/items/igm/1500x1500/7861044603168-1.jpg">
+        <h3>Caramelos</h3>
+        <p>Caramelos de varios sabores.</p>
+        <p class="precio">$0.50</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=400">
+        <h3>Bombones</h3>
+        <p>Bombones rellenos de chocolate.</p>
+        <p class="precio">$1.50</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://www.tia.com.ec/media/catalog/product/2/6/263823000_ui.jpg_1732566606052_1.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700&format=jpeg">
+        <h3>Chupetes</h3>
+        <p>Chupetes dulces y coloridos.</p>
+        <p class="precio">$0.25</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOwfCm0NAnPIjpY10g2yYz_4Mp8sOlcWBv5ekdz_r0GIJyzU1IkzWWPKxz&s=10">
+        <h3>Helados</h3>
+        <p>Helados de diferentes sabores.</p>
+        <p class="precio">$1.00</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400">
+        <h3>Pasteles</h3>
+        <p>Pasteles suaves y deliciosos.</p>
+        <p class="precio">$2.50</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=400">
+        <h3>Cupcakes</h3>
+        <p>Pequeños pasteles decorados.</p>
+        <p class="precio">$1.25</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400">
+        <h3>Galletas con chocolate</h3>
+        <p>Galletas con trozos de chocolate.</p>
+        <p class="precio">$1.50</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4OMRgsNl8KPp6KPDtNkycfNLW8WL_JwpMgibhyHjeMQZvnxtvW976n0s&s=10">
+        <h3>Trufas</h3>
+        <p>Pequeñas bolitas de chocolate.</p>
+        <p class="precio">$1.75</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://annaspasteleria.com/wp-content/uploads/2016/01/28-1077-post/DSC_1659web.jpg">
+        <h3>Donas</h3>
+        <p>Donas dulces y decoradas.</p>
+        <p class="precio">$1.00</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://acdn-us.mitiendanube.com/stores/516/580/products/005056511-ead0746e378ad98c5016668027079595-1024-1024.webp">
+        <h3>Malvaviscos</h3>
+        <p>Malvaviscos suaves y esponjosos.</p>
+        <p class="precio">$0.80</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=400">
+        <h3>Brownies</h3>
+        <p>Brownies de chocolate.</p>
+        <p class="precio">$1.50</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://www.fybeca.com/on/demandware.static/-/Sites-masterCatalog_FybecaEcuador/default/dwc4d3fe66/images/large/100234847-MENTOS-CARAMELOS-PERFETI-MENTA-2904-G-UNIDAD.jpg">
+        <h3>Caramelos de menta</h3>
+        <p>Caramelos refrescantes.</p>
+        <p class="precio">$0.60</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAqhx3XfkE2ohKTyphl0cMTJEPMzUeoCVYQ7JmcrtA8ZxsK1fBNelnwmXB&s=10">
+        <h3>Paletas de caramelo</h3>
+        <p>Paletas de diferentes colores.</p>
+        <p class="precio">$0.50</p>
+        <a href="#" class="boton">COMPRAR</a>
+    </div>
+
+</div>
+
+<footer id="contacto">
+    <h2>DE MARKET CUENCA</h2>
+    <p>Gracias por visitar nuestro supermercado.</p>
+    <p>Calidad, variedad y buenos precios.</p>
+    <p>© 2026 DE MARKET CUENCA</p>
+</footer>
+
+</body>
+</html>
+
